@@ -1,0 +1,1 @@
+<h1>Students All Data {{$data}}</h1>
